@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "twenty-nouns-backend"
+version = "0.1.0"
+description = "FastAPI backend for Twenty Nouns game"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+#package-mode = false
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.111.0"
+uvicorn = {extras = ["standard"], version = "^0.30.0"}
+pydantic = "^2.8.0"
+python-dotenv = "^1.0.1"
+httpx = "^0.27.0"
+openai = "^1.37.0"
+
+#[tool.poetry.group.dev.dependencies]
+#black = "^24.8.0"
+
+[tool.black]
+line-length = 100
+target-version = ["py311"]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
